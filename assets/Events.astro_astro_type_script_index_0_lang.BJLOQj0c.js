@@ -1,0 +1,1 @@
+import{t}from"./base.C4oU7Pz8.js";var e=t(`#st`);Date.now()>Date.UTC(2026,11,31,20,30)&&(e.textContent=e.dataset.past);
